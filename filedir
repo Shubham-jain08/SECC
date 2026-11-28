@@ -1,0 +1,34 @@
+secc-main/
+├── Fall_Detection_Backend/
+│   ├── .env
+│   ├── app.py
+│   ├── backend_test.py
+│   ├── DatabaseConnectionTest.py
+│   ├── fall_detection_model_v3.h5
+│   ├── preprocess_sisfall.py
+│   └── train_model.py
+└── Frontend/
+    ├── .next/
+    ├── node_modules/
+    ├── public/
+    │   ├── file.svg
+    │   ├── globe.svg
+    │   ├── next.svg
+    │   ├── vercel.svg
+    │   └── window.svg
+    ├── src/
+    │   └── app/
+    │       ├── favicon.ico
+    │       ├── globals.css
+    │       ├── layout.tsx
+    │       └── page.tsx
+    ├── .gitignore
+    ├── eslint.config.mjs
+    ├── logo.svg
+    ├── next-env.d.ts
+    ├── next.config.ts
+    ├── package-lock.json
+    ├── package.json
+    ├── postcss.config.mjs
+    ├── README.md
+    └── tsconfig.json
