@@ -1,0 +1,8 @@
+flask
+pymongo
+flask-cors
+werkzeug
+tensorflow
+numpy
+python-dotenv
+requests
